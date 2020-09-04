@@ -41,7 +41,7 @@ Part orders:
 * NAND Chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 * NOR chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS02N/296-1627-5-ND/277273
 * 12 volt wall wart [Newark Part number 28-19366](https://www.newark.com/pro-elec/28-19366/12vdc-1a-regulated-ac-power-adapter/dp/25AC5051)
-* Darlington Transistor, TIP122G [Newark part][https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294]
+* Darlington Transistor, TIP122G [Newark part](https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294)
 
 ## Lab 03 - Etch-a-sketch
 

@@ -43,6 +43,9 @@ Part orders:
 * AND chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS08N/296-1633-5-ND/277279
 * 12 volt wall wart [Newark Part number 28-19366](https://www.newark.com/pro-elec/28-19366/12vdc-1a-regulated-ac-power-adapter/dp/25AC5051)
 * Darlington Transistor, TIP122G [Newark part](https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294)
+* 12 volt motor options:
+With no encoder (used in Haptic paddle): https://www.jameco.com/shop/ProductDisplay?catalogId=10001&langId=-1&storeId=10001&productId=238473
+With encoders (Pololu's series): https://www.pololu.com/product/4757
 
 ## Lab 03 - Etch-a-sketch
 
@@ -161,4 +164,4 @@ Part orders:
 Outside "Starter" Ideas
 
 # The Haptic Paddle
-
+https://hapkit.stanford.edu/build.html

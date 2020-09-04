@@ -4,30 +4,151 @@ Welcome to the PSU-Mechatronics-Labs wiki!
 This is the host page for Dr. Brennan's material for Penn State Mechanical Engineering's Mechatronics Page, ME 454
 
 ***
+# Labs:
+***
+## Lab 0 - Introduction
 
-# Lab 0 - Introduction
 This contains the lab introduction materials and the information for the first at-home assignment, "Beats of my Heart"
 
-# Lab 01 - Playing with Lights
+Code
 
-# Lab 02 - Moving upward
+Diagrams
 
-# Lab 03 - Etch-a-sketch
+Part orders:
 
-# Lab 04 - Servos
+## Lab 01 - Playing with Lights
+Goal:
 
-# Lab 05 - Encoders
+Lab writeup:
 
-# Lab 06 - Signal Filtering
+Code:
 
-# Lab 07 - DC Motors
+Diagrams:
 
-# Lab 08a - System Identification of Motors
+Part orders:
 
-# Lab 08b - Introduction to the Redbot
+## Lab 02 - Moving upward
 
-# Lab 09 - Emergency Braking
+Goal:
 
-# Lab 10 - Wall-following 
+Lab writeup:
 
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 03 - Etch-a-sketch
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 04 - Servos
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 05 - Encoders
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 06 - Signal Filtering
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 07 - DC Motors
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 08a - System Identification of Motors
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 08b - Introduction to the Redbot
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 09 - Emergency Braking
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+## Lab 10 - Wall-following 
+
+Goal:
+
+Lab writeup:
+
+Code:
+
+Diagrams:
+
+Part orders:
+
+***
+Outside "Starter" Ideas
+
+# The Haptic Paddle
 

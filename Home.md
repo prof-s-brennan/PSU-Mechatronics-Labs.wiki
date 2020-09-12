@@ -52,6 +52,9 @@ Part orders:
 
 * * (Newarks): https://www.newark.com/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/80Y0024
 
+Order List:
+1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
+2. 2020-09-07,IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 
 ## Lab 03 - Etch-a-sketch
 

@@ -124,6 +124,11 @@ Diagrams:
 
 Part orders:
 
+NOTE: 
+19:1 gear box is back driveable and is able to use its inertia to keep spinning
+30:1 difficult to spin and unable to keep spinning
+50:1 cannot be back driven
+
 ## Lab 08a - System Identification of Motors
 
 Goal:

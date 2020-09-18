@@ -45,7 +45,7 @@ Part orders:
 * 12 volt 1A wall wart [Newark Part number 28-19366](https://www.newark.com/pro-elec/28-19366/12vdc-1a-regulated-ac-power-adapter/dp/25AC5051)
 * 12 volt 1A :[Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 * 12 volt 2A :[Amazon 2x 12V 2A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082C6XF88/ref=emc_b_5_t?th=1)
-* Darlington Transistor, TIP122G [Newark part](https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294)
+* Darlington Transistor, TIP122G [Digi-Key](https://www.digikey.com/product-detail/en/on-semiconductor/TIP122G/TIP122GOS-ND/920327), [Newark part](https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294),
 * 12 volt motor options:
 
 * * With no encoder (used in Haptic paddle): https://www.jameco.com/shop/ProductDisplay?catalogId=10001&langId=-1&storeId=10001&productId=238473

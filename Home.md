@@ -46,14 +46,8 @@ Part orders:
 * 12 volt 1A :[Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 * 12 volt 2A :[Amazon 2x 12V 2A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082C6XF88/ref=emc_b_5_t?th=1)
 * Darlington Transistor, TIP122G [Digi-Key](https://www.digikey.com/product-detail/en/on-semiconductor/TIP122G/TIP122GOS-ND/920327), [Newark part](https://www.newark.com/on-semiconductor/tip122g/bipolar-bjt-single-transistor/dp/38K8294),
-* 12 volt motor options:
 
-* * With no encoder (used in Haptic paddle): https://www.jameco.com/shop/ProductDisplay?catalogId=10001&langId=-1&storeId=10001&productId=238473
 
-* * With encoders (Pololu's series): https://www.pololu.com/product/4757, [20.4:1 Metal Gearmotor 25Dx65L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4883)
-* * With encoders [Encoder Metal Gearmotor 12V DC High Speed 600RPM Gear Motor with 48CPR Encoder](https://www.amazon.com/Motor-Encoder-Speed-Gearmotor-Robotics/dp/B07GNDG2NC/ref=sr_1_5?dchild=1&keywords=encoder+metal+gearmotor+12v+dc+high+speed+with+encoder&qid=1600461747&sr=8-5)
-* * encoders: 1. [Signswise Incremental Optical Rotary Encoder for Arduino 600P/R Wide Voltage Power Supply DC 5-24V 6mm Shaft Quadrature](https://www.amazon.com/Signswise-Incremental-Encoder-Dc5-24v-Voltage/dp/B00Y9KDDCY/ref=pd_sbs_4?pd_rd_w=VltG8&pf_rd_p=703f3758-d945-4136-8df6-a43d19d750d1&pf_rd_r=DNVBGGCP6DF24EG7T1RR&pd_rd_r=62f42b92-60d1-46f7-9d48-793a2d355641&pd_rd_wg=vXnKx&pd_rd_i=B00Y9KDDCY), 
-2. [ESD1D-S00-GC0024L](https://www.mouser.com/ProductDetail/Bourns/ESD1D-S00-GC0024L?qs=CrTVAl0CcnKJsKzUk15nsA%3D%3D&gclid=Cj0KCQjwnqH7BRDdARIsACTSAdvv3JNzb7ALOSKS0m1E_SIXNIMYJ2F4j_juKg8aOB2y9fn_2BhufU8aAvF0EALw_wcB)
 * * (Newarks): https://www.newark.com/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/80Y0024
 
 Order List:
@@ -99,7 +93,8 @@ Code:
 Diagrams:
 
 Part orders:
-
+* *  [Signswise Incremental Optical Rotary Encoder for Arduino 600P/R Wide Voltage Power Supply DC 5-24V 6mm Shaft Quadrature](https://www.amazon.com/Signswise-Incremental-Encoder-Dc5-24v-Voltage/dp/B00Y9KDDCY/ref=pd_sbs_4?pd_rd_w=VltG8&pf_rd_p=703f3758-d945-4136-8df6-a43d19d750d1&pf_rd_r=DNVBGGCP6DF24EG7T1RR&pd_rd_r=62f42b92-60d1-46f7-9d48-793a2d355641&pd_rd_wg=vXnKx&pd_rd_i=B00Y9KDDCY), 
+* * [ESD1D-S00-GC0024L](https://www.mouser.com/ProductDetail/Bourns/ESD1D-S00-GC0024L?qs=CrTVAl0CcnKJsKzUk15nsA%3D%3D&gclid=Cj0KCQjwnqH7BRDdARIsACTSAdvv3JNzb7ALOSKS0m1E_SIXNIMYJ2F4j_juKg8aOB2y9fn_2BhufU8aAvF0EALw_wcB)
 
 ## Lab 06 - Signal Filtering
 
@@ -124,6 +119,12 @@ Code:
 Diagrams:
 
 Part orders:
+* 12 volt motor options:
+
+* * With no encoder (used in Haptic paddle): https://www.jameco.com/shop/ProductDisplay?catalogId=10001&langId=-1&storeId=10001&productId=238473
+
+* * With encoders (Pololu's series): https://www.pololu.com/product/4757, [20.4:1 Metal Gearmotor 25Dx65L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4883)
+* * With encoders (Amazon) [Encoder Metal Gearmotor 12V DC High Speed 600RPM Gear Motor with 48CPR Encoder](https://www.amazon.com/Motor-Encoder-Speed-Gearmotor-Robotics/dp/B07GNDG2NC/ref=sr_1_5?dchild=1&keywords=encoder+metal+gearmotor+12v+dc+high+speed+with+encoder&qid=1600461747&sr=8-5)
 
 NOTE: 
 19:1 gear box is back driveable and is able to use its inertia to keep spinning

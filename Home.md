@@ -123,7 +123,7 @@ Part orders:
 
 * * With no encoder (used in Haptic paddle): https://www.jameco.com/shop/ProductDisplay?catalogId=10001&langId=-1&storeId=10001&productId=238473
 
-* * With encoders (Pololu's series): https://www.pololu.com/product/4757, [20.4:1 Metal Gearmotor 25Dx65L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4883)
+* * With encoders (Pololu's series): [6.3:1 Metal Gearmotor 37Dx65L mm 12V with 64 CPR Encoder (Helical Pinion)](https://www.pololu.com/product/4757), [20.4:1 Metal Gearmotor 25Dx65L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4883)
 * * With encoders (Amazon) [Encoder Metal Gearmotor 12V DC High Speed 600RPM Gear Motor with 48CPR Encoder](https://www.amazon.com/Motor-Encoder-Speed-Gearmotor-Robotics/dp/B07GNDG2NC/ref=sr_1_5?dchild=1&keywords=encoder+metal+gearmotor+12v+dc+high+speed+with+encoder&qid=1600461747&sr=8-5)
 
 NOTE: 

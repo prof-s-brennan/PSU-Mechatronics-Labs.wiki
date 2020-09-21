@@ -53,8 +53,10 @@ Part orders:
 Ordered List:
 1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
-3. 2020-09-21, 12 volt 1A, 40 quantities: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
-4. 2020-09-21, 12 volt 1A, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
+3. 2020-09-21, 12 volt 1A POWER SUPPLY, 40 quantities: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+4. 2020-09-21, 12 Motor, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
+5. 2020-09-21, 	Bipolar (BJT) Transistor NPN, TIP122GOS-ND, 500 quantities, [Bipolar (BJT) Transistor NPN - Darlington 100V 5A 2W Through Hole TO-220AB](https://www.digikey.com/product-detail/en/TIP122G/TIP122GOS-ND/920327?utm_medium=email&utm_source=oce&utm_campaign=3480_OCE20RT&utm_content=productdetail_US&utm_cid=1463925&so=65952879&mkt_tok=eyJpIjoiWXpobVlXRTNNMlE1WkRnMyIsInQiOiJIM29Na0ZCNzBZQzdcL2RBQ2RxUlwvNEQxTXo1OG1FOTFYRXArRndmMjM5UEZyTm5HREQ4eDdhT0FqenA4b1FYSERFUUdXTXd3djc5aXZCNW5pSkE0NWdXZjVCYjVMMXJQandQeWNYU1hiVkw1cGx6QlZtS0hBYlVFblwvVW9ZMnZFKyJ9)
+
 
 ## Lab 03 - Etch-a-sketch
 

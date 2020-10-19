@@ -37,7 +37,7 @@ Code:
 
 Diagrams:
 
-Part orders:
+Part order options:
 * NAND Chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 * NOR chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS02N/296-1627-5-ND/277273
 * AND chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS08N/296-1633-5-ND/277279
@@ -50,7 +50,7 @@ Part orders:
 
 * * (Newarks): https://www.newark.com/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/80Y0024
 
-Ordered List:
+List of Parts We Ordered :
 1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 3. 2020-09-21, 12 volt 1A POWER SUPPLY, 40 quantities: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)

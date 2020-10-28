@@ -116,10 +116,10 @@ Code:
 Diagrams:
 
 Lab Materials and Part orders:
-1. IR sensors: [Sharp GP2Y0A21YK] (https://www.sparkfun.com/products/242), or [ Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
+1. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 2. [Infrared Sensor Jumper Wire](https://www.sparkfun.com/products/8733)
 3. Arduino board in the Tool Kits, https://store.arduino.cc/usa/student-kit
-4. Smaller Capacitors, like 1μF, 4.7μF,10μF, the type can be Aluminum Electrolytic Capacitors
+4. Smaller Capacitors for the analog filters design, like 1μF, 4.7μF,10μF, the type can be Aluminum Electrolytic Capacitors, [Digikey Link](https://www.digikey.com/en/products/filter/aluminum-electrolytic-capacitors/58?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IA9lANogIB0A7AAQCtAYiALqkAOALlCACqAOwCWvAPKYAsoWz4ArgCdCIAL5rSMKiDTZu2NOLJLOaoA)
 
 ## Lab 07 - DC Motors
 

@@ -15,6 +15,7 @@ Code
 Diagrams
 
 Part orders:
+1. Arduino Board in the Tool Kits, https://store.arduino.cc/usa/student-kit
 
 ## Lab 01 - Playing with Lights
 Goal:
@@ -26,6 +27,8 @@ Code:
 Diagrams:
 
 Part orders:
+1. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
+2. Arduino Board and some wires in the Tool Kits,https://store.arduino.cc/usa/student-kit
 
 ## Lab 02 - Moving upward
 

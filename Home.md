@@ -176,29 +176,13 @@ Part orders:
 1. Redbot: https://learn.sparkfun.com/tutorials/experiment-guide-for-redbot-with-shadow-chassis/all
 
 
-## Lab 09 - Emergency Braking
+## Lab 09 - Speed Parking
+See the repo here: [PSU-Mechatronics-Lab-Remote-02-Speed-Parking](https://github.com/prof-s-brennan/PSU-Mechatronics-Lab-Remote-02-Speed-Parking/wiki)
 
-Goal:
-
-Lab writeup:
-
-Code:
-
-Diagrams:
-
-Part orders:
 
 ## Lab 10 - Wall-following 
+See the repo here: [PSU-Mechatronics-Lab-Remote-03-Wall-Following](https://github.com/prof-s-brennan/PSU-Mechatronics-Lab-Remote-03-Wall-Following/wiki)
 
-Goal:
-
-Lab writeup:
-
-Code:
-
-Diagrams:
-
-Part orders:
 
 ***
 Outside "Starter" Ideas

@@ -26,7 +26,7 @@ Code:
 
 Diagrams:
 
-Part orders:
+Lab Materials:
 1. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
 2. Arduino Board and some wires in the Tool Kits,https://store.arduino.cc/usa/student-kit
 
@@ -40,7 +40,7 @@ Code:
 
 Diagrams:
 
-Part order options:
+Potential Part order options:
 * NAND Chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 * NOR chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS02N/296-1627-5-ND/277273
 * AND chips: https://www.digikey.com/product-detail/en/texas-instruments/SN74LS08N/296-1633-5-ND/277279
@@ -53,7 +53,7 @@ Part order options:
 
 * * (Newarks): https://www.newark.com/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/80Y0024
 
-Lab Parts and orders:
+Lab Materials (orders):
 1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 3. Arduino Board, LED, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
@@ -69,7 +69,7 @@ Code:
 
 Diagrams:
 
-Lab Parts and orders:
+Lab Parts:
 1. 2 Potentiometers 10kΩ and 2 Knob potentiometers in the Tool Kits, https://store.arduino.cc/usa/student-kit
 2. Arduino Board, LED, button, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
 
@@ -83,9 +83,9 @@ Code:
 
 Diagrams:
 
-Part orders:
+Lab Parts:
 1. Servo motor, LEDs, Photodiode, and some resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
-
+2. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
 
 ## Lab 05 - Encoders
 
@@ -119,7 +119,7 @@ Lab Materials and Part orders:
 1. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 2. [Infrared Sensor Jumper Wire](https://www.sparkfun.com/products/8733)
 3. Arduino board in the Tool Kits, https://store.arduino.cc/usa/student-kit
-4. Smaller Capacitors for the analog filters design, like 1μF, 4.7μF,10μF, the type can be Aluminum Electrolytic Capacitors, [Digikey Link](https://www.digikey.com/en/products/filter/aluminum-electrolytic-capacitors/58?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IA9lANogIB0A7AAQCtAYiALqkAOALlCACqAOwCWvAPKYAsoWz4ArgCdCIAL5rSMKiDTZu2NOLJLOaoA)
+4. Smaller Capacitors for the design of the analog filter, like 1μF, 4.7μF,10μF, the type can be Aluminum Electrolytic Capacitors, [Digikey Link](https://www.digikey.com/en/products/filter/aluminum-electrolytic-capacitors/58?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IA9lANogIB0A7AAQCtAYiALqkAOALlCACqAOwCWvAPKYAsoWz4ArgCdCIAL5rSMKiDTZu2NOLJLOaoA)
 
 ## Lab 07 - DC Motors
 
@@ -144,7 +144,7 @@ NOTE:
 30:1 difficult to spin and unable to keep spinning
 50:1 cannot be back driven
 
-Parts we ordered:
+Lab Materials and Parts we ordered:
 1. 2020-09-21, 12 volt 1A POWER SUPPLY, 40 quantities: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 2. 2020-09-21, 12 Motor, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
 3. 2020-09-21, 	Bipolar (BJT) Transistor NPN, TIP122GOS-ND, 500 quantities, [Bipolar (BJT) Transistor NPN - Darlington 100V 5A 2W Through Hole TO-220AB](https://www.digikey.com/product-detail/en/TIP122G/TIP122GOS-ND/920327?utm_medium=email&utm_source=oce&utm_campaign=3480_OCE20RT&utm_content=productdetail_US&utm_cid=1463925&so=65952879&mkt_tok=eyJpIjoiWXpobVlXRTNNMlE1WkRnMyIsInQiOiJIM29Na0ZCNzBZQzdcL2RBQ2RxUlwvNEQxTXo1OG1FOTFYRXArRndmMjM5UEZyTm5HREQ4eDdhT0FqenA4b1FYSERFUUdXTXd3djc5aXZCNW5pSkE0NWdXZjVCYjVMMXJQandQeWNYU1hiVkw1cGx6QlZtS0hBYlVFblwvVW9ZMnZFKyJ9)

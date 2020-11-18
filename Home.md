@@ -56,6 +56,10 @@ Potential Part order options:
 Lab Materials (orders):
 1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
+
+Lab Materials:
+1. IC gate AND, SN74LS08N, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
+2. IC gate XOR, SN74AHC86N, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 3. Arduino Board, LED, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
 
 
@@ -83,7 +87,7 @@ Code:
 
 Diagrams:
 
-Lab Parts:
+Lab Materials:
 1. Servo motor, LEDs, Photodiode, and some resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
 2. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
 
@@ -101,9 +105,13 @@ Potential Part orders:
 * *  [Signswise Incremental Optical Rotary Encoder for Arduino 600P/R Wide Voltage Power Supply DC 5-24V 6mm Shaft Quadrature](https://www.amazon.com/Signswise-Incremental-Encoder-Dc5-24v-Voltage/dp/B00Y9KDDCY/ref=pd_sbs_4?pd_rd_w=VltG8&pf_rd_p=703f3758-d945-4136-8df6-a43d19d750d1&pf_rd_r=DNVBGGCP6DF24EG7T1RR&pd_rd_r=62f42b92-60d1-46f7-9d48-793a2d355641&pd_rd_wg=vXnKx&pd_rd_i=B00Y9KDDCY), 
 * * [ESD1D-S00-GC0024L](https://www.mouser.com/ProductDetail/Bourns/ESD1D-S00-GC0024L?qs=CrTVAl0CcnKJsKzUk15nsA%3D%3D&gclid=Cj0KCQjwnqH7BRDdARIsACTSAdvv3JNzb7ALOSKS0m1E_SIXNIMYJ2F4j_juKg8aOB2y9fn_2BhufU8aAvF0EALw_wcB)
 
-Lab Parts and Orders:
-1. 2020-09-21, 12 Motor, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
+Lab Parts Orders:
+1. 2020-09-21, 12V Motor, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
+
+Lab Materials:
+1. 12V DC Motor: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
 2. Arduino board in the Tool Kits, https://store.arduino.cc/usa/student-kit
+
 
 ## Lab 06 - Signal Filtering
 
@@ -115,7 +123,8 @@ Code:
 
 Diagrams:
 
-Lab Materials and Part orders:
+
+Lab Materials :
 1. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 2. [Infrared Sensor Jumper Wire](https://www.sparkfun.com/products/8733)
 3. Arduino board in the Tool Kits, https://store.arduino.cc/usa/student-kit
@@ -144,10 +153,15 @@ NOTE:
 30:1 difficult to spin and unable to keep spinning
 50:1 cannot be back driven
 
-Lab Materials and Parts we ordered:
+Parts ordered:
 1. 2020-09-21, 12 volt 1A POWER SUPPLY, 40 quantities: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 2. 2020-09-21, 12 Motor, 40 quantities: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
 3. 2020-09-21, 	Bipolar (BJT) Transistor NPN, TIP122GOS-ND, 500 quantities, [Bipolar (BJT) Transistor NPN - Darlington 100V 5A 2W Through Hole TO-220AB](https://www.digikey.com/product-detail/en/TIP122G/TIP122GOS-ND/920327?utm_medium=email&utm_source=oce&utm_campaign=3480_OCE20RT&utm_content=productdetail_US&utm_cid=1463925&so=65952879&mkt_tok=eyJpIjoiWXpobVlXRTNNMlE1WkRnMyIsInQiOiJIM29Na0ZCNzBZQzdcL2RBQ2RxUlwvNEQxTXo1OG1FOTFYRXArRndmMjM5UEZyTm5HREQ4eDdhT0FqenA4b1FYSERFUUdXTXd3djc5aXZCNW5pSkE0NWdXZjVCYjVMMXJQandQeWNYU1hiVkw1cGx6QlZtS0hBYlVFblwvVW9ZMnZFKyJ9)
+
+Lab Materials:
+1. 12 volt 1A POWER SUPPLY: [Amazon 2x 12V 1A power supply adapter & 2x DC female connector](https://www.amazon.com/dp/B082D7W362/ref=sspa_dk_detail_1?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyRjdWQlpQMjE1TTk3JmVuY3J5cHRlZElkPUEwODU2ODc0WE9ZNTBWUzZJUzQmZW5jcnlwdGVkQWRJZD1BMDE3MTA4M1NaQ1pWOERSSEhLVyZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+2. 12V DC Motor: [9.7:1 Metal Gearmotor 25Dx63L mm LP 12V with 48 CPR Encoder](https://www.pololu.com/product/4882)
+3. Bipolar (BJT) Transistor NPN, TIP122GOS-ND, [Bipolar (BJT) Transistor NPN - Darlington 100V 5A 2W Through Hole TO-220AB](https://www.digikey.com/product-detail/en/TIP122G/TIP122GOS-ND/920327?utm_medium=email&utm_source=oce&utm_campaign=3480_OCE20RT&utm_content=productdetail_US&utm_cid=1463925&so=65952879&mkt_tok=eyJpIjoiWXpobVlXRTNNMlE1WkRnMyIsInQiOiJIM29Na0ZCNzBZQzdcL2RBQ2RxUlwvNEQxTXo1OG1FOTFYRXArRndmMjM5UEZyTm5HREQ4eDdhT0FqenA4b1FYSERFUUdXTXd3djc5aXZCNW5pSkE0NWdXZjVCYjVMMXJQandQeWNYU1hiVkw1cGx6QlZtS0hBYlVFblwvVW9ZMnZFKyJ9)
 
 
 ## Lab 08a - System Identification of Motors
@@ -172,17 +186,23 @@ Code:
 
 Diagrams:
 
-Part orders:
+Lab Materials:
 1. Redbot: https://learn.sparkfun.com/tutorials/experiment-guide-for-redbot-with-shadow-chassis/all
-
+2. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 
 ## Lab 09 - Speed Parking
 See the repo here: [PSU-Mechatronics-Lab-Remote-02-Speed-Parking](https://github.com/prof-s-brennan/PSU-Mechatronics-Lab-Remote-02-Speed-Parking/wiki)
 
+Lab Materials:
+1. Redbot: https://learn.sparkfun.com/tutorials/experiment-guide-for-redbot-with-shadow-chassis/all
+2. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 
 ## Lab 10 - Wall-following 
 See the repo here: [PSU-Mechatronics-Lab-Remote-03-Wall-Following](https://github.com/prof-s-brennan/PSU-Mechatronics-Lab-Remote-03-Wall-Following/wiki)
 
+Lab Materials:
+1. Redbot: https://learn.sparkfun.com/tutorials/experiment-guide-for-redbot-with-shadow-chassis/all
+2. IR sensors: [Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242) , or [Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 
 ***
 Outside "Starter" Ideas

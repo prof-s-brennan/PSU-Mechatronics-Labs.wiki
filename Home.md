@@ -27,8 +27,14 @@ Code:
 Diagrams:
 
 Lab Materials:
-1. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
-2. Arduino Board and some wires in the Tool Kits,https://store.arduino.cc/usa/student-kit
+| Id | Name | Quantity | Description| Order link |
+| --- | --- | --- | --- | --- |
+| 1 | LED | 1 | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 2 | Phototransistor | 1 | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 3 | Resistors | 1 | 220Ω,1KΩ,10kΩ | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 4 | Capacitor | 1 | 1uF,4.7μF,10μF,100uF | DigiKey, Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 5 | Arduino Uno | 1 | ARDUINO UNO REV3 | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 6 | Jumper Wire | several | female-male, male-male, female-female | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 
 ## Lab 02 - Moving upward
 

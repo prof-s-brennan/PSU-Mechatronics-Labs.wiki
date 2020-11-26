@@ -26,6 +26,9 @@ Code:
 
 Diagrams:
 
+References:
+1. https://www.electronics-notes.com/articles/electronic_components/transistor/phototransistor-circuits-applications.php
+
 Lab Materials:
 | Id | Name | Quantity | Description| Order link |
 | --- | --- | --- | --- | --- |

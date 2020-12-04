@@ -67,10 +67,14 @@ Lab Materials (orders):
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 
 Lab Materials:
-1. IC gate AND, SN74LS08N, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
-2. IC gate XOR, SN74AHC86N, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
-3. Arduino Board, LED, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
-
+| Id | Name | Quantity | Description| Order link |
+| --- | --- | --- | --- | --- |
+| 1 | LED | several | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 2 | IC gate AND | 1| SN74LS08N| https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272 |
+| 3 | IC gate XOR | 1| SN74AHC86N| https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774 |
+| 4 | Capacitor | 1 | Options: 1μF,4.7μF,10μF,100μF | DigiKey, Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 5 | Arduino Uno | 1 | ARDUINO UNO REV3 | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 6 | Jumper Wire | several | female-male, male-male, female-female | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 
 ## Lab 03 - Etch-a-sketch
 

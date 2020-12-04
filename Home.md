@@ -63,14 +63,14 @@ Potential Part order options:
 * * (Newarks): https://www.newark.com/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/80Y0024
 
 Lab Materials (orders):
-1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272
+1. 2020-09-07, IC gate AND, SN74LS08N, 500 quantities, https://www.digikey.com/en/products/detail/texas-instruments/SN74LS08N/277279
 2. 2020-09-07, IC gate XOR, SN74AHC86N, 500 quantities, https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774
 
 Lab Materials:
 | Id | Name | Quantity | Description| Order link |
 | --- | --- | --- | --- | --- |
 | 1 | LED | several | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
-| 2 | IC gate AND | 1| SN74LS08N| https://www.digikey.com/product-detail/en/texas-instruments/SN74LS00N/296-1626-ND/277272 |
+| 2 | IC gate AND | 1| SN74LS08N| https://www.digikey.com/en/products/detail/texas-instruments/SN74LS08N/277279 |
 | 3 | IC gate XOR | 1| SN74AHC86N| https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774 |
 | 4 | Capacitor | 1 | Options: 1μF,4.7μF,10μF,100μF | DigiKey, Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 | 5 | Arduino Uno | 1 | ARDUINO UNO REV3 | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |

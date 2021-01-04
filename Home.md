@@ -87,6 +87,16 @@ Code:
 Diagrams:
 
 Lab Parts:
+Lab Materials:
+| Id | Name | Quantity | Description| Order link |
+| --- | --- | --- | --- | --- |
+| 1 | LED | several | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 2 | IC gate AND | 1| SN74LS08N| https://www.digikey.com/en/products/detail/texas-instruments/SN74LS08N/277279 |
+| 3 | IC gate XOR | 1| SN74AHC86N| https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC86N/296-4627-5-ND/375774 |
+| 4 | Capacitor | 1 | Options: 1μF,4.7μF,10μF,100μF | DigiKey, Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 5 | Arduino Uno | 1 | ARDUINO UNO REV3 | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 6 | Jumper Wire | several | female-male, male-male, female-female | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+
 1. 2 Potentiometers 10kΩ and 2 Knob potentiometers in the Tool Kits, https://store.arduino.cc/usa/student-kit
 2. Arduino Board, LED, button, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
 

@@ -109,8 +109,11 @@ Lab writeup:
 Code:
 
 Diagrams:
+<p align="left">
+<img src="https://github.com/prof-s-brennan/PSU-Mechatronics-Labs/blob/master/Lab%2004%20Servo.jpg" width="480" height="360"alt="Lab03 Servo"  title="Lab03 Servo"/> <br>
+</p>
 
-Lab Materials:
+
 Lab Materials:
 | Id | Name | Quantity | Description| Order link |
 | --- | --- | --- | --- | --- |

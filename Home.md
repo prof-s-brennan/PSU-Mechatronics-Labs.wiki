@@ -85,8 +85,10 @@ Lab writeup:
 Code:
 
 Diagrams:
+<p align="left">
+<img src="https://github.com/prof-s-brennan/PSU-Mechatronics-Labs/blob/master/Lab%2003%20MATLAB%20Etch%20A%20Sketch.jpg" alt="Lab03 Diagrams"  title="Lab03 Diagrams"/> <br>
+</p>
 
-Lab Parts:
 Lab Materials:
 | Id | Name | Quantity | Description| Order link |
 | --- | --- | --- | --- | --- |

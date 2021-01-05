@@ -86,7 +86,7 @@ Code:
 
 Diagrams:
 <p align="left">
-<img src="https://github.com/prof-s-brennan/PSU-Mechatronics-Labs/blob/master/Lab%2003%20MATLAB%20Etch%20A%20Sketch.jpg" width="480" height="480"alt="Lab03 Diagrams"  title="Lab03 Diagrams"/> <br>
+<img src="https://github.com/prof-s-brennan/PSU-Mechatronics-Labs/blob/master/Lab%2003%20MATLAB%20Etch%20A%20Sketch.jpg" width="480" height="360"alt="Lab03 Diagrams"  title="Lab03 Diagrams"/> <br>
 </p>
 
 Lab Materials:

@@ -100,9 +100,6 @@ Lab Materials:
 | 6 | Jumper Wire | several | female-male, male-male, female-female | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 | 7 | Resistors | several | Options: 220Ω, 560Ω, 1KΩ, 4.7 kΩ, 10kΩ | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 
-1. 2 Potentiometers 10kΩ and 2 Knob potentiometers in the Tool Kits, https://store.arduino.cc/usa/student-kit
-2. Arduino Board, LED, button, and resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
-
 ## Lab 04 - Servos
 
 Goal:
@@ -114,8 +111,15 @@ Code:
 Diagrams:
 
 Lab Materials:
-1. Servo motor, LEDs, Photodiode, and some resistors in the Tool Kits, https://store.arduino.cc/usa/student-kit
-2. One LED, one Photodiode, and some resistors(220Ω,1KΩ,10kΩ) in the Tool Kits, https://store.arduino.cc/usa/student-kit
+Lab Materials:
+| Id | Name | Quantity | Description| Order link |
+| --- | --- | --- | --- | --- |
+| 1 | LED | several | LED | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 2 | Servo motor| 1| SM-S2309S | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 3 | Phototransistor | 1 | Light sensor | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 4 | Arduino Uno | 1 | ARDUINO UNO REV3 | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 5 | Jumper Wire | several | female-male, male-male, female-female | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
+| 6 | Resistors | several | Options: 220Ω, 560Ω, 1KΩ, 4.7 kΩ, 10kΩ | Arduino Tool Kits, https://store.arduino.cc/usa/student-kit |
 
 ## Lab 05 - Encoders
 
